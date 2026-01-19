@@ -1,9 +1,8 @@
 <?php
-
     $server = "localhost";
     $username = "root";
     $password = "";
-    $db = "plantshop";
+    $db = "plant-ecommerce";
 
     $conn = mysqli_connect($server, $username, $password, $db);
 
